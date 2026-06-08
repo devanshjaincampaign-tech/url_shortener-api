@@ -4,7 +4,7 @@ A production-ready URL shortening service built with Node.js, Express, and Postg
 
 ## Live Demo
 
-Base URL: `https://your-deployed-url.railway.app`
+Base URL: `https://urlshortener-api-production.up.railway.app`
 
 > Test the API directly using the endpoints documented below.
 
